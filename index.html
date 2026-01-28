@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Cristiano Ronaldo | Huyền thoại bóng đá</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #F8FAFC;
+            color: #374151;
+            line-height: 1.6;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background-color: #8B0000;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+            font-size: 36px;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        /* ===== LAYOUT ===== */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            margin-bottom: 30px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        }
+
+        section h2 {
+            color: #8B0000;
+            margin-bottom: 15px;
+            border-left: 6px solid #DA291C;
+            padding-left: 10px;
+        }
+
+        /* ===== IMAGE PLACEHOLDER ===== */
+        .img-box {
+    width: 100%;
+    height: 180px;
+    background-color: #E5E7EB;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6B7280;
+    margin-top: auto;
+    font-style: italic;
+}
+.career-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+.career-img2 {
+	width: 80px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 10px; 
+}
+
+
+
+        /* ===== CLUB GRID ===== */
+        .clubs {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+
+        .club-card {
+            border: 1px solid #E5E7EB;
+            border-radius: 10px;
+            padding: 15px;
+            transition: transform 0.3s;
+        }
+
+        .club-card:hover {
+            transform: translateY(-5px);
+        }
+        .club-card {
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    padding: 15px;
+    transition: transform 0.3s;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+               /* ===== TIMELINE ===== */
+        .timeline {
+            border-left: 4px solid #DA291C;
+            padding-left: 20px;
+        }
+
+        .timeline-item {
+            margin-bottom: 25px;
+        }
+
+        .timeline-item h3 {
+            margin: 0;
+            color: #111827;
+        }
+
+        /* ===== ACHIEVEMENTS ===== */
+        .achievements {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .achievement-card {
+            border: 1px solid #E5E7EB;
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+    background-color: #8B0000;
+    color: #E5E7EB;
+    text-align: center;
+    padding: 40px 20px;   
+    font-size: 16px;     
+    line-height: 1.8;
+}
+        /* ===== FULL ACHIEVEMENT WITH IMAGES ===== */
+.achievement-section {
+    margin-top: 30px;
+}
+
+.achievement-group {
+    margin-bottom: 35px;
+}
+
+.achievement-group h3 {
+    color: #8B0000;
+    margin-bottom: 15px;
+}
+
+.achievement-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.achievement-item {
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 15px;
+    background-color: #FFFFFF;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+}
+
+.achievement-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    background-color: #E5E7EB;
+}
+
+.caption {
+    font-size: 14px;
+    color: #6B7280;
+    margin-top: 6px;
+    font-style: italic;
+}
+
+.achievement-item p {
+    margin-top: 10px;
+    font-size: 15px;
+}
+    </style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <h1>Cristiano Ronaldo</h1>
+    <p>Huyền thoại bóng đá thế giới – Biểu tượng của khát vọng, kỷ luật và vinh quang</p>
+</header>
+
+<div class="container">
+
+    <!-- ===== GIỚI THIỆU ===== -->
+    <section>
+        <h2>Giới thiệu chung</h2>
+        <p>
+            Cristiano Ronaldo dos Santos Aveiro là một trong những cầu thủ bóng đá vĩ đại
+            nhất mọi thời đại. Anh sinh ngày 5/2/1985 tại Madeira, Bồ Đào Nha. 
+            Với tinh thần kỷ luật, ý chí thép và khát khao chiến thắng mạnh mẽ,
+            Ronaldo đã chinh phục hàng loạt danh hiệu cá nhân và tập thể trong suốt sự nghiệp.
+        </p>
+
+        <div class="img-box">
+            <img src="Screenshot 2026-01-27 at 17.56.44.jpeg" alt="Ronaldo tại Manchester United" class="career-img">
+        </div>
+    </section>
+
+    <!-- ===== CÂU LẠC BỘ ===== -->
+    <section>
+        <h2>Sự nghiệp câu lạc bộ</h2>
+
+        <div class="clubs">
+
+            <div class="club-card">
+                <h3>Sporting CP</h3>
+                <p>
+                    Đây là nơi Ronaldo bắt đầu sự nghiệp chuyên nghiệp.
+                    Tài năng của anh nhanh chóng thu hút sự chú ý từ các ông lớn châu Âu.
+                </p>
+                <div class="img-box"><img src="rona-1600743665-6007-1600743766.jpeg" alt="Ronaldo tại Manchester United" class="career-img">
+            </div>
+        </div>
+
+
+            <div class="club-card">
+                <h3>Manchester United</h3>
+                <p>
+                    Ronaldo gia nhập Manchester United năm 2003.
+                    Tại đây, anh trở thành siêu sao hàng đầu thế giới,
+                    giành Quả bóng Vàng đầu tiên và nhiều danh hiệu lớn.
+                </p>
+                <div class="img-box">
+                	<img src="cristiano_ronaldo_netted_the_opener_in_the_final_as_manchester_united_won_the_uefa_champions_league_in_2008.jpeg" alt="Ronaldo tại Manchester United" class="career-img">
+                </div>
+            </div>
+
+            <div class="club-card">
+                <h3>Real Madrid</h3>
+                <p>
+                    Giai đoạn đỉnh cao nhất sự nghiệp của Ronaldo.
+                    Anh trở thành chân sút vĩ đại nhất lịch sử CLB
+                    và giành 4 Champions League.
+                </p>
+                <div class="img-box">
+                <img src="x97qqfozqae31.jpg" alt="Ronaldo tại Manchester United" class="career-img">
+            </div>
+            </div>
+            <div class="club-card">
+                <h3>Juventus</h3>
+                <p>
+                    Ronaldo tiếp tục khẳng định đẳng cấp tại Serie A,
+                    giúp Juventus giành nhiều chức vô địch quốc nội.
+                </p>
+                <div class="img-box">
+                <img src="cristiano_ronaldo___juventus_fc_by_ybern4rdgfx-dchrywi.png" alt="Ronaldo tại Manchester United" class="career-img">
+            </div>
+            
+            </div>
+            <div class="club-card">
+                <h3>Al Nassr</h3>
+                <p>
+                    Năm 2023, Cristiano Ronaldo gia nhập Al Nassr, mở ra chương mới
+            cho sự nghiệp tại Ả Rập Xê Út. Anh nhanh chóng trở thành thủ lĩnh
+            của đội bóng và góp phần nâng tầm giải đấu Saudi Pro League.
+                </p>
+                <div class="img-box"> 
+                <img src="20250626_132927_1s45pi7e.jpg" alt="Ronaldo tại Manchester United" class="career-img"></div>
+               
+       
+  </div>
+</div>
+
+    </section>
+
+    <!-- ===== TIMELINE ===== -->
+    <section>
+        <h2>Timeline sự nghiệp</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h3>2003 – Gia nhập Manchester United</h3>
+                <p>
+                    Ronaldo chính thức bước ra ánh sáng bóng đá thế giới
+                    và nhanh chóng trở thành trụ cột của đội bóng.
+                </p>
+                <div class="img-box"><img src="3f879780-1e46-41e4-9ee5-ff7680cb8689.jpeg" alt="Ronaldo tại Manchester United" class="career-img"></div>
+            </div>
+
+            <div class="timeline-item">
+                <h3>2008 – Quả bóng Vàng đầu tiên</h3>
+                <p>
+                    Sau một mùa giải bùng nổ, Ronaldo giành Quả bóng Vàng,
+                    khẳng định vị thế cầu thủ xuất sắc nhất thế giới.
+                </p>
+                <div class="img-box"><img src="Nguoi-ngoai-hanh-tinh-Ronaldo-Bong-vang-khong-vet-xuoc-khoa-mieng-anti-fan-ronaldo-b--ng-v--ng-2008-1512702397-48-width660height492.jpg" alt="Ronaldo tại Manchester United" class="career-img"></div>
+            </div>
+            <div class="timeline-item">
+                <h3>2009 – Chuyển đến Real Madrid</h3>
+                <p>
+                    Ronaldo chia tay Manchester united và chuyển đến Real Madrid. Tại đây anh đã trở thành con quái vật thực sự.
+                </p>
+                <div class="img-box"><img src="c738cfea-d264-42d2-aff9-4ac54c250cfd.jpeg" alt="Ronaldo tại Manchester United" class="career-img"></div>
+            </div>
+
+            <div class="timeline-item">
+                <h3>2018 – Chuyển đến Juventus</h3>
+                <p>
+                    Ronaldo bước sang thử thách mới tại Serie A
+                    và tiếp tục duy trì phong độ đỉnh cao.
+                </p>
+                <div class="img-box"><img src="63075e42-fd4d-4a0a-be19-a6b3a5e91e56.jpeg" class="career-img"></div></div>
+                <div class="timeline-item">
+                <h3>2021 – Trở lại mái nhà xưa</h3>
+                <p>
+                    Sau khi chia tay Juventus, Ronaldo khi ấy đã được sir Alex Ferguson kêu gọi về lại nhà hát của những giấc mơ. Tại đây anh đã khẳng định đẳng cấp của mình tại giải đầu khắc nghiệt nhất hành tinh khi đã 36 tuổi.
+                </p>
+                <div class="img-box"><img src="cr78.mp4.png" alt="Ronaldo tại Manchester United" class="career-img"></div>
+            </div>
+                <div class="club">
+    <h3>2023 – Gia nhập Al Nassr</h3>
+                <p>
+                    Năm 2023, Cristiano Ronaldo gia nhập Al Nassr, mở ra chương mới
+        trong sự nghiệp tại Ả Rập Xê Út. Anh nhanh chóng trở thành thủ lĩnh
+        của đội bóng và góp phần nâng tầm giải đấu Saudi Pro League.
+                </p>
+                <div class="img-box">
+                	<img src="b0c9162b-43e3-49e0-8e25-bf5ae1be2f9a.jpeg" alt="Ronaldo tại Manchester United" class="career-img">
+                </div>
+            </div>
+
+  </div>
+            </div>
+
+
+        </div>
+
+    <section>
+    <h2>Thành tích trong sự nghiệp của Cristiano Ronaldo</h2>
+
+    <div class="achievement-section">
+
+        <!-- ===== DANH HIỆU TẬP THỂ ===== -->
+        <div class="achievement-group">
+            <h3>🏆 Danh hiệu tập thể</h3>
+
+            <div class="achievement-list">
+                <div class="achievement-item">
+                    <img src="cristianoronaldo-cropped-m0dm5-7165-4329-1528428166.jpg.jpeg" alt="Ronaldo nâng cúp Champions League">
+                    <div class="caption">Ronaldo nâng cúp Champions League</div>
+                    <p>5 lần vô địch UEFA Champions League cùng Manchester United và Real Madrid.</p>
+                </div>
+
+                <div class="achievement-item">
+                    <img src="ggg.jpg" alt="ronaldo cầm cúp">
+                    <div class="caption">Chức vô địch EURO 2016 - 2025 </div>
+                    <p>Vô địch EURO 2016 cùng đội tuyển Bồ Đào Nha – danh hiệu lớn đầu tiên trong lịch sử quốc gia. Từ khoảnh khắc ấy đến năm 2025, Cristiano Ronaldo không chỉ là người hùng của một giải đấu, mà còn là biểu tượng của tinh thần chiến đấu, khát vọng chiến thắng và di sản bền vững cho các thế hệ sau.</p>
+                </div>
+
+                <div class="achievement-item">
+                    <img src="images1398443_a.jpeg" alt="cúp vô địch quốc nội">
+                    <div class="caption">Các chức vô địch quốc nội</div>
+                    <p>Vô địch Premier League, La Liga và Serie A – hiếm cầu thủ làm được điều này.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== DANH HIỆU CÁ NHÂN ===== -->
+        <div class="achievement-group">
+            <h3>🏅 Danh hiệu cá nhân</h3>
+
+            <div class="achievement-list">
+                <div class="achievement-item">
+                    <img src="3_1.jpeg" alt="5 quả bóng vàng">
+                    <div class="caption">5 Quả bóng Vàng</div>
+                    <p>Ronaldo giành 5 Quả bóng Vàng, khẳng định đẳng cấp cầu thủ xuất sắc nhất thế giới.</p>
+                </div>
+
+                <div class="achievement-item">
+                    <img src="1444806637-bong-da-ronaldo.jpg" alt="ronaldo và 4 chiếc giày vàng châu âu">
+                    <div class="caption">Chiếc giày vàng châu Âu</div>
+                    <p>4 Chiếc giày vàng – minh chứng cho khả năng săn bàn đáng kinh ngạc.</p>
+                </div>
+
+                <div class="achievement-item">
+                    <img src="fifa the best 2021 4.jpg" alt="">
+                    <div class="caption">Cầu thủ xuất sắc nhất FIFA</div>
+                    <p>Nhiều lần được FIFA và UEFA vinh danh là cầu thủ hay nhất năm.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== KỶ LỤC GHI BÀN ===== -->
+        <div class="achievement-group">
+            <h3>⚽ Kỷ lục ghi bàn</h3>
+
+            <div class="achievement-list">
+                <div class="achievement-item">
+                    <img src="cuoc_dua_vua_pha_luoi_champions_league_fmlz.jpg" alt="Cuộc đua “vua phá lưới” Champions League: Ronaldo cô đơn trên đỉnh">
+                    <div class="caption">Vua phá lưới Champions League</div>
+                    <p>Cầu thủ ghi nhiều bàn thắng nhất lịch sử UEFA Champions League.</p>
+                </div>
+
+                <div class="achievement-item">
+                    <img src="anh-5-1408695669.jpg" alt="Huyền thoại Real Madrid">
+                    <div class="caption">Huyền thoại Real Madrid</div>
+                    <p>Chân sút vĩ đại nhất lịch sử Real Madrid với hơn 450 bàn thắng.</p>
+                </div>
+
+                <div class="achievement-item">
+                    <img src="khoanh-khac-ronaldo-1725839358665854790335.jpg" alt="">
+                    <div class="caption">Kỷ lục đội tuyển quốc gia</div>
+                    <p>Cầu thủ ghi nhiều bàn nhất trong lịch sử bóng đá cấp đội tuyển quốc gia.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    Báo tường điện tử về cầu thủ xuất sắc nhất thế giới – Cristiano Ronaldo <br>
+    Thực hiện bởi Nhật Huy - Minh Long
+</footer>
+
+</body>
+</html>
+
